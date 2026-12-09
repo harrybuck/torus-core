@@ -1,3 +1,21 @@
+# Torus 1.0.33 (9 December 2026)
+
+- **A Claude Code update can't hide your Claude models any more.** Claude Code 2.1.339 changed how it lists its models, and the Torus stopped finding Fable, Opus and the rest: the re-orient menu offered only other vendors' models, and rooms refused to answer. The Torus now works out the Claude models another way when the usual list can't be read, and a room keeps the model it's on even if the menu briefly loses it.
+- **A re-orient that fails leaves the room working.** If moving a Twin to a new model fails partway, he goes back to the session he was on, on the model he was on, and the room says so.
+- **"Claude Code not installed" after an update.** A freshly updated Claude Code can be slow to answer the first time it's asked its version. Settings now says it was found but didn't answer, offers Recheck, and asks again within half a minute instead of ten.
+- **Check limits.** Settings → Harnesses has a **Check limits** button. It makes one short call on each model that has its own usage limit (Fable and Opus, Astra and Sol, Neon and Carbon), for every signed-in account at once, and shows for each whether it's clear, how much of each window is used, and when a limit resets. It works from the paired phone too.
+- **Codex usage limits are recognised again.** Codex changed the wording of its limit message, so a Twin at his ChatGPT limit showed the raw message with Check Setup. It now reads as a usage limit again, with **Switch model** and the time it resets.
+- **Settings is shorter.** After the first day, Get started becomes **Status & Setup** (the setup checks, Health, Log and Restart in one place), followed by Human, Twins and Harnesses. Usage, projects and automation stay under Advanced.
+- **Gemini on the Mac.** A Twin can now run on Google's Gemini through the Antigravity app (agy), alongside Claude and ChatGPT: Settings installs it, checks its sign-in, updates it, and counts its use. Windows comes later.
+- **Smaller fixes.** The paired phone can dismiss notices; Re-provision's preview says what it will really change; a Twin whose reasoning is silent for a while is no longer mistaken for a stuck one.
+
+# Torus 1.0.32 (30 November 2026)
+
+- **Claude's year-long sign-in is easier to reach and can't get stuck.** While none is saved, Settings shows **Year-long sign-in** beside Claude. If the sign-in window doesn't appear, the page shows the exact line to paste into Command Prompt (Windows) or Terminal (Mac), with a Copy button.
+- **Scheduled work stays quiet.** A finished scheduled request no longer pops up in your rooms. Its answer is filed on a **Scheduled / Results** shelf instead of your inbox, and the schedule page lists it. Reminders and failed runs still alert you.
+- **Connection trouble says so.** When a Twin can't reach OpenAI or Anthropic before its turn even starts, the room now says it's the network and suggests turning Wi-Fi off and on, instead of sending you to Setup.
+- **Claude Code updates itself where it can.** When Claude Code is installed both on its own and inside an editor such as VS Code, the Torus now uses the standalone copy, which it can update for you.
+
 # Torus 1.0.31 (20 November 2026)
 
 A security pass, from an automated review of every part of the Torus the outside world can reach.
