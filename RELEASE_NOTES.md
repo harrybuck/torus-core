@@ -1,3 +1,17 @@
+# Torus 1.0.34 (16 December 2026)
+
+- **Upgrade from inside the Torus.** Settings → Status & Setup checks GitHub once a day and offers **Upgrade** when a new release is out. It downloads the package, waits until no Twin is working, and swaps the application in place; your Twins, chats, Library and sign-ins stay. After this release you should not need to download and run the installer again.
+- **Your year-long Claude sign-in survives a reinstall.** Removing the Torus used to delete it along with the Torus's settings, so a reinstall quietly fell back to an ordinary sign-in that expired days later. Remove now keeps it with your data, and the next install puts it back.
+- **A stuck sign-in ends.** If Claude or Codex never shows its sign-in link, the page now says so after 45 seconds instead of "preparing" forever, and Reconnect Claude takes you to the year-long sign-in page rather than back to the stuck one.
+- **See every room at a glance.** The top bar shows a pill for each room used in the last day: a working room shows its time and a bar filling toward its turn limit; a room whose Twin answered, or failed, while you were elsewhere gets a green or red outline, and its browser tab's icon turns the same colour.
+- **Chats are faster.** Rooms open and refresh several times faster on a large history, and a second Enter while a message is sending no longer sends it twice.
+- **Argument maps.** A Library note can carry an argument map: the claims it makes, what rests on what, and what attacks what. **Arguments** on a note has your automation Twin build one (it checks the map's quotes against the note before saving it); **Map** draws it; the ▾ beside Map offers **Regenerate**, keeping any claims in your own voice.
+- **Choose the automation model.** Settings → Automation can now name the model the default Twin uses for enrichment and its scheduled routines, instead of always following his last chat.
+- **Pages use the window you give them.** Pages now widen with your browser window, keeping a margin, instead of sitting in a fixed column.
+- **A quieter Library inbox.** Failure notices (a blocked scheduled task, a Bot that could not file) arrive as notices in your rooms and on the Schedule page instead of as Library notes, and only email you send yourself to the capture address becomes a note.
+- **Gemini.** Long notes go to Gemini in parts instead of being refused; its context gauge reads against the 512K it can actually use before compacting; scheduled Gemini work is told it has no tools, so it no longer fails reaching for one; room permissions can be granted per project from the Review page.
+- **Smaller fixes.** Italics inside bold render in rooms; Claude room sessions no longer compact at a third of their window; Check limits reads Gemini's real limits.
+
 # Torus 1.0.33 (9 December 2026)
 
 - **A Claude Code update can't hide your Claude models any more.** Claude Code 2.1.339 changed how it lists its models, and the Torus stopped finding Fable, Opus and the rest: the re-orient menu offered only other vendors' models, and rooms refused to answer. The Torus now works out the Claude models another way when the usual list can't be read, and a room keeps the model it's on even if the menu briefly loses it.
