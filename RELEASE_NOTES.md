@@ -1,3 +1,7 @@
+# Torus 1.0.35 (16 December 2026)
+
+- **Claude's sign-in page shows its link again.** Claude now sends people to claude.ai to sign in rather than claude.com, and the Torus only recognised the old address, so the sign-in page sat on "preparing its sign-in page" with no link. It finds the new address, and keeps refreshing until the link appears.
+
 # Torus 1.0.34 (16 December 2026)
 
 - **Upgrade from inside the Torus.** Settings → Status & Setup checks GitHub once a day and offers **Upgrade** when a new release is out. It downloads the package, waits until no Twin is working, and swaps the application in place; your Twins, chats, Library and sign-ins stay. After this release you should not need to download and run the installer again.
