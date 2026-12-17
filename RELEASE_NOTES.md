@@ -1,3 +1,7 @@
+# Torus 1.0.36 (16 December 2026)
+
+- **Settings says which Claude sign-in you're on.** The Claude row in Status & Setup now reads "with the year-long sign-in, renew by …" or "with an ordinary sign-in, which expires", so you can see at a glance whether the year-long sign-in is in place, and the year-long sign-in page says so in as many words.
+
 # Torus 1.0.35 (16 December 2026)
 
 - **Claude's sign-in page shows its link again.** Claude now sends people to claude.ai to sign in rather than claude.com, and the Torus only recognised the old address, so the sign-in page sat on "preparing its sign-in page" with no link. It finds the new address, and keeps refreshing until the link appears.
